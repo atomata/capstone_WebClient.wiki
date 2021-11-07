@@ -1,18 +1,18 @@
 # System Test GIFs
 
-* US1 - [EDEX-267] Loading from JSON from Azure DB
-* US2 - [EDEX-327] Loading Apparatuses as GameObjects in Application
-* US3 - [EDEX-329] Reading Inputs to Load from Apparatus
-* US4 - [EDEX-274] Loading Inputs as Visible Buttons
-* US5 - [EDEX-241] JS Buttons interacting with WebGL App
+* [US1 - [EDEX-267] Loading from JSON from Azure DB](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-1)
+* [US2 - [EDEX-327] Loading Apparatuses as GameObjects in Application](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-2)
+* [US3 - [EDEX-329] Reading Inputs to Load from Apparatus](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-3)
+* [US4 - [EDEX-274] Loading Inputs as Visible Buttons](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-4)
+* [US5 - [EDEX-241] JS Buttons interacting with WebGL App](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-5)
 
 # User Stories
 
-## US1 - [EDEX-267]
-## US2 - [EDEX-327]
+## US1
+## US2
 
 
-## US3 - [EDEX-329]
-## US4 - [EDEX-274]
+## US3
+## US4
 
-## US5 - [EDEX-241]
+## US5

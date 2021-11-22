@@ -8,7 +8,8 @@
 # User Stories
 
 ## US-1
-https://i.imgur.com/ACILWA8.mp4
+HQ: https://i.imgur.com/ACILWA8.mp4
+
 ![](https://i.imgur.com/yHJDzPv.gif)
 ![](https://i.imgur.com/vNMUF1K.png)
 

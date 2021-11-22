@@ -15,13 +15,13 @@ HQ: https://i.imgur.com/ACILWA8.mp4
 
 ## US-2
 ## US-3
-HQ: https://i.imgur.com/7Op3bdo.mp4
+HQ: https://i.imgur.com/uCJWheg.mp4
 
 ![](https://i.imgur.com/PWPG4cI.gif)
 ![](https://i.imgur.com/oxjNBys.png)
 
 ## US-4
-HQ: https://i.imgur.com/EyZANva.mp4
+HQ: https://i.imgur.com/AFQ8G7H.mp4
 
 ![](https://i.imgur.com/S8f8Hij.gif)
 ![](https://i.imgur.com/zPjZH40.png)

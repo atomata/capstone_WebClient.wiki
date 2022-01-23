@@ -1,11 +1,14 @@
 # System Test GIFs
 
+## Release 1
 * [US-1 - [EDEX-327] Loading Apparatuses as GameObjects in Application](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-1)
 * [US-2 - [EDEX-329] Reading Inputs to Load from Apparatus](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-2)
 * [US-3 - [EDEX-274] Loading Inputs as Visible Buttons](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-3)
 * [US-4 - [EDEX-241] JS Buttons interacting with WebGL App](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-4)
 
-# User Stories
+## Release 2
+
+# User Stories (Release 1)
 
 ## US-1
 HQ: https://i.imgur.com/ACILWA8.mp4

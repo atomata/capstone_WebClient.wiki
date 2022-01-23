@@ -8,23 +8,27 @@
 
 ## Release 2
 
-# User Stories (Release 1)
+# User Stories
 
-## US-1
+## Release 1
+
+### US-1
 HQ: https://i.imgur.com/ACILWA8.mp4
 
 ![](https://i.imgur.com/yHJDzPv.gif)
 ![](https://i.imgur.com/vNMUF1K.png)
 
-## US-2
-## US-3
+### US-2
+### US-3
 HQ: https://i.imgur.com/uCJWheg.mp4
 
 ![](https://i.imgur.com/PWPG4cI.gif)
 ![](https://i.imgur.com/oxjNBys.png)
 
-## US-4
+### US-4
 HQ: https://i.imgur.com/AFQ8G7H.mp4
 
 ![](https://i.imgur.com/S8f8Hij.gif)
 ![](https://i.imgur.com/zPjZH40.png)
+
+## Release 2

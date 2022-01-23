@@ -7,6 +7,7 @@
 * [US-4 - [EDEX-241] JS Buttons interacting with WebGL App](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-4)
 
 ## Release 2
+* [US-5 - [EDEX-267] Select apparatus from cloud storage to start creating experience](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-5)
 
 # User Stories
 
@@ -32,3 +33,5 @@ HQ: https://i.imgur.com/AFQ8G7H.mp4
 ![](https://i.imgur.com/zPjZH40.png)
 
 ## Release 2
+
+### US-5

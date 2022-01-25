@@ -13,6 +13,12 @@
 * [US-8 - [EDEX-268] Apparatus hierarchy inspector](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-8)
 * [US-9 - [EDEX-336] Populate the action list for the selected component in an apparatus](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-9)
 * [US-10 - [EDEX-337] Parse the apparatus Json file in a tree structure](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-10)
+* [US-11 - [EDEX-338] Reorder items in the action list](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-11)
+* [US-12 - [EDEX-340] Serialize an experience as a json file](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-12)
+* [US-13 - [EDEX-341] Load an experience from a json file](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-13)
+* [US-14 - [EDEX-344] Workbench Page](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-14)
+* [US-15 - [EDEX-339] Ability the preview the experience I have created in the experience editor](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-15)
+* [US-16 - [EDEX-343] Login with a username](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-16)
 
 # User Stories
 
@@ -50,3 +56,15 @@ HQ: https://i.imgur.com/1oRYRtU.mp4
 ### US-10
 HQ: https://i.imgur.com/bHKVxlZ.mp4
 ![]()
+
+### US-11
+
+### US-12
+### US-13
+### US-14
+HQ: https://i.imgur.com/TWJQ8Gw.mp4
+
+### US-15
+https://i.imgur.com/H7F3mdr.mp4
+
+### US-16

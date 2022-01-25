@@ -8,7 +8,8 @@
 
 ## Release 2
 * [US-5 - [EDEX-267] Select apparatus from cloud storage to start creating experience](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-5)
-* [US-6 - [EDEX-268] Apparatus hierarchy inspector](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-6)
+* [US-6 - [EDEX-342] Frontend for apparatus fetching/selection step](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-6)
+* [US-10 - [EDEX-268] Apparatus hierarchy inspector](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-10)
 
 # User Stories
 
@@ -36,5 +37,6 @@ HQ: https://i.imgur.com/AFQ8G7H.mp4
 ## Release 2
 
 ### US-5
-
 ### US-6
+HQ:https://i.imgur.com/1oRYRtU.mp4
+![](https://i.imgur.com/1oRYRtU.mp4)

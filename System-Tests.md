@@ -49,16 +49,19 @@ HQ: https://i.imgur.com/AFQ8G7H.mp4
 ### US-6
 ### US-7
 Demo: https://i.imgur.com/1oRYRtU.mp4
+
 ![](https://i.imgur.com/E2PW41u.png)
 
 ### US-8
 ### US-9
 ### US-10
 Demo: https://i.imgur.com/bHKVxlZ.mp4
+
 ![](https://i.imgur.com/D5Yi63T.png)
 
 ### US-11
-X
+Demo: Unavailable. Selenium does not properly detect dragged actions.
+
 ![](https://i.imgur.com/aZFQEpI.png)
 ![](https://i.imgur.com/orAWRQf.png)
 
@@ -66,13 +69,16 @@ X
 ### US-13
 ### US-14
 Demo: https://i.imgur.com/TWJQ8Gw.mp4
+
 ![](https://i.imgur.com/eevlHma.png)
 
 ### US-15
 Demo: https://i.imgur.com/H7F3mdr.mp4
+
 ![](https://i.imgur.com/H8c2HSv.png)
 ![](https://i.imgur.com/dq0BeiA.png)
 
 ### US-16
 Demo: https://i.imgur.com/sBtCIyJ.mp4
+
 ![](https://i.imgur.com/RQmDv3N.png)

@@ -10,7 +10,9 @@
 * [US-5 - [EDEX-267] Select apparatus from cloud storage to start creating experience](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-5)
 * [US-6 - [EDEX-342] Frontend for apparatus fetching/selection step](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-6)
 * [US-7 - [EDEX-353] As a user, when I'm waiting for the editor to load, I shall have a loading indicator](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-7)
-* [US-10 - [EDEX-268] Apparatus hierarchy inspector](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-10)
+* [US-8 - [EDEX-268] Apparatus hierarchy inspector](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-8)
+* [US-9 - [EDEX-336] Populate the action list for the selected component in an apparatus](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-9)
+* [US-10 - [EDEX-337] Parse the apparatus Json file in a tree structure](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-10)
 
 # User Stories
 
@@ -40,5 +42,11 @@ HQ: https://i.imgur.com/AFQ8G7H.mp4
 ### US-5
 ### US-6
 ### US-7
-HQ:https://i.imgur.com/1oRYRtU.mp4
+HQ: https://i.imgur.com/1oRYRtU.mp4
 ![](https://i.imgur.com/MOUkkAq.gif)
+
+### US-8
+### US-9
+### US-10
+HQ: https://i.imgur.com/bHKVxlZ.mp4
+![]()

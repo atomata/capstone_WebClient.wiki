@@ -92,23 +92,45 @@ Demo: https://i.imgur.com/W2A0L5D.mp4
 
 ### US-20
 ### US-21
-Demo: https://i.imgur.com/a/42jpdKJ.mp4
+Demo: https://i.imgur.com/42jpdKJ.mp4
 
-### US-20
-### US-21
-Demo: https://i.imgur.com/a/42jpdKJ.mp4
-### US-20
-### US-21
-Demo: https://i.imgur.com/a/42jpdKJ.mp4
-### US-20
-### US-21
-Demo: https://i.imgur.com/a/42jpdKJ.mp4
-### US-20
-### US-21
-Demo: https://i.imgur.com/a/42jpdKJ.mp4
-### US-20
-### US-21
-Demo: https://i.imgur.com/a/42jpdKJ.mp4
-### US-20
-### US-21
-Demo: https://i.imgur.com/a/42jpdKJ.mp4
+### US-22
+### US-23
+Demo: https://i.imgur.com/wOLafQT.mp4
+
+### US-24
+### US-25
+Demo: https://i.imgur.com/AUV65pv.mp4
+
+### US-26
+**Unavailable.** Selenium does not properly detect the add buttons used for selecting actions. More specifically, it freezes when trying to add actions.
+
+### US-27
+### US-28
+### US-29
+### US-30
+Demo: https://i.imgur.com/wJyQA0C.mp4
+
+### US-31
+**Unavailable.** Selenium does not properly detect dragged actions.
+
+### US-32
+**Unavailable.** Selenium does not properly detect key presses unless given a specific form target
+
+### US-33
+Demo: https://i.imgur.com/nsipnDi.mp4
+
+### US-34
+**Unavailable.** Selenium does not properly detect the add buttons used for selecting skyboxes.
+
+### US-35
+Demo: https://i.imgur.com/y7zlDS3.mp4
+
+### US-36
+Demo: https://i.imgur.com/LborZ8T.mp4
+
+### US-37
+Demo: https://i.imgur.com/iqYXYAR.mp4
+
+### US-38
+Demo: https://i.imgur.com/66PFfE8.mp4

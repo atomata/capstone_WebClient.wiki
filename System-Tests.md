@@ -20,6 +20,30 @@
 * [US-15 - [EDEX-339] Ability the preview the experience I have created in the experience editor](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-15)
 * [US-16 - [EDEX-343] Login with a username](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-16)
 
+## Release 3
+* [US-17 - [EDEX-386] Login page enhancement](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-17)
+* [US-18 - [EDEX-387] Workbench page enhancement](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-18)
+* [US-19 - [EDEX-406] Replace description with last modified date in workbench](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-19)
+* [US-20 - [EDEX-388] Selection page enhancement](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-20)
+* [US-21 - [EDEX-404] Enhance Selection UI](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-21)
+* [US-22 - [EDEX-389] Editor sidebar implementation](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-22)
+* [US-23 - [EDEX-400] Combining action and apparatus menu (Action menu added for each apparatus)](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-23)
+* [US-24 - [EDEX-394] Make Actionsequence scrollable](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-24)
+* [US-25 - [EDEX-396] Enhance Actionsequence styling](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-25)
+* [US-26 - [EDEX-392] Action sequence enhancement](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-26)
+* [US-27 - [EDEX-365] Implement Text input box in editor](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-27)
+* [US-28 - [EDEX-368] Update experience serialization to support user input text](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-28)
+* [US-29 - [EDEX-408] Integrate textbox with new UI](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-29)
+* [US-30 - [EDEX-412] Have a save indicator](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-30)
+* [US-31 - [EDEX-413] Enhance text box position](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-31)
+* [US-32 - [EDEX-399] Implement the play button in the action sequence](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-32)
+* [US-33 - [EDEX-403] Enhance Skybox UI](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-33)
+* [US-34 - [EDEX-414] Save the skybox with experience](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-34)
+* [US-35 - [EDEX-407] Autosave](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-35)
+* [US-36 - [EDEX-373] Beginner's guide](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-36)
+* [US-37 - [EDEX-410] User Authentication](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-37)
+* [US-38 - [EDEX-411] Fix the live web to show the images](https://github.com/atomata/capstone_WebClient/wiki/System-Tests#us-38)
+
 # User Stories
 
 ## Release 1

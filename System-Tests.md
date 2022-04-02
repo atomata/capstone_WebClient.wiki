@@ -113,18 +113,19 @@ Demo: https://i.imgur.com/sBtCIyJ.mp4
 ### US-18
 ### US-19
 Demo: https://i.imgur.com/W2A0L5D.mp4
+![](https://i.imgur.com/vNMUF1K.png)
 
 ### US-20
 ### US-21
-Demo: https://i.imgur.com/42jpdKJ.mp4
+Demo: https://i.imgur.com/gc4kvpg.gif
 
 ### US-22
 ### US-23
-Demo: https://i.imgur.com/wOLafQT.mp4
+Demo: https://i.imgur.com/nwl2Mmw.mp4
 
 ### US-24
 ### US-25
-Demo: https://i.imgur.com/AUV65pv.mp4
+Demo: https://i.imgur.com/1wuyhvV.mp4
 
 ### US-26
 **Unavailable.** Selenium does not properly detect the add buttons used for selecting actions. More specifically, it freezes when trying to add actions.
@@ -148,13 +149,13 @@ Demo: https://i.imgur.com/nsipnDi.mp4
 **Unavailable.** Selenium does not properly detect the add buttons used for selecting skyboxes.
 
 ### US-35
-Demo: https://i.imgur.com/y7zlDS3.mp4
+Demo: https://i.imgur.com/ncvbXPX.gif
 
 ### US-36
-Demo: https://i.imgur.com/LborZ8T.mp4
+Demo: https://i.imgur.com/ifAQCKJ.gif
 
 ### US-37
 Demo: https://i.imgur.com/iqYXYAR.mp4
 
 ### US-38
-Demo: https://i.imgur.com/66PFfE8.mp4
+Demo: https://i.imgur.com/ygA14XT.gif
